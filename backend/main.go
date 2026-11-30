@@ -18,6 +18,7 @@ import (
 
 func main() {
 	cfg := loadConfig()
+	cfg.ContentDir = ensureContentDir(cfg.ContentDir)
 	// Pastikan file .mjs (worker pdf.js) dikirim sebagai JavaScript, juga di Windows.
 	_ = mime.AddExtensionType(".mjs", "text/javascript")
 	mux := http.NewServeMux()
