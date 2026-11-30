@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dzaki-repi.vercel.app/sitemap.xml
